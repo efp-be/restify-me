@@ -1,0 +1,20 @@
+{
+  "name": "books-rest-api-node",
+  "version": "1.0.0",
+  "description": "Node.js API to give REST compliant",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "joi": "^17.13.3"
+  }
+}
